@@ -1,5 +1,5 @@
 ---
-title: "דברי הקדמה"
+title: "\"לימוד תיאוריה מוזיקלית ומוזיקה בחינם - דברי הקדמה\""
 description: ""
 keywords: "מוזיקה,מוסיקה,לימוד,דיקציה,רסיטל,צורת,מונחים"
 route: ""
@@ -23,7 +23,6 @@ isHome: true
 <div style="text-align: justify;"><span style="font-family: arial,helvetica,sans-serif;"><span style="font-size: 14px;"><strong>בכל&nbsp; שאלה&nbsp; בנושא המוזיקה , בקשה&nbsp; או&nbsp; עזרה בנושא זה תוכלו לפנות אלי&nbsp;</strong></span></span><strong style="font-family: arial, helvetica, sans-serif; font-size: 14px;">לפלאפון&nbsp;&nbsp;<span style="color: #0000ff;">050-8422065</span><br>או לכתובת הדואר&nbsp;&nbsp;</strong><strong style="font-size: 14px; font-family: arial, helvetica, sans-serif;">האלקטרוני</strong><strong style="font-size: 14px; font-family: arial, helvetica, sans-serif;">&nbsp;<span style="font-size: 16px;">&nbsp;<span style="font-size: 14px;"><u><span style="color: #0000ff;">levyh_12@bezeqint.net</span></u><span style="color: #0000ff;">&nbsp; &nbsp;&nbsp;</span></span></span>&nbsp;</strong></div>
 <div style="text-align: justify;"><br><span style="font-family: arial,helvetica,sans-serif;"><span style="font-size: 14px;"><strong>אשמח&nbsp;לקבל: הערות, בקשות, תוספות, שינויים, תיקונים וכיוצא בזה הקשורים באתר זה.&nbsp;</strong></span><br><br><strong style="font-size: 14px;">נכון להיום, אתר זה נצפה מעל&nbsp;<span style="color: #0000ff;">28</span></strong></span><strong style="font-size: 14px;"><span style="color: #0000ff;">1</span></strong><strong style="font-size: 14px;"><span style="color: #0000ff;">,000</span>&nbsp;גולשים.&nbsp;</strong></div>
 <div style="text-align: justify;"><span style="font-family: arial,helvetica,sans-serif;"><br><span style="font-size: 14px;"><strong>אני מקוה שתהנו מאתר זה...</strong></span></span><br><br></div>
-
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>&nbsp;</div>
 <div style="text-align: left;">&nbsp;</div>
 </div>
