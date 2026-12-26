@@ -189,79 +189,13 @@ isHome: false
 </tr>
 </tbody>
 </table>
-<div style="clear: both; text-align: justify;"><br>הערה: ישנם עוד 12 סולמות שהם לא בשימוש יומי. לעיתים רחוקות נעשה שימוש בסולמות אלו במוזיקת הג'אז.&nbsp;<br><br>רה דיאז מז'ור&nbsp;<br>מי דיאז מז'ור<br>סול דיאז מז'ור&nbsp;<br>לה דיאז מז'ור<br>סי דיאז מז'ור&nbsp;<br>מי דיאז מינור<br>סי דיאז מינור<br>פה במול מז'ור<br>דו במול מינור<br>רה במול מינור<br>פה במול מינור<br>סול במול מינור.&nbsp;<br>&nbsp;<span style="font-size: 14px;"><strong>&nbsp;</strong></span></div>
+<div style="clear: both; text-align: justify;"><br>הערה: ישנם עוד 12 סולמות שהם לא בשימוש יומי. לעיתים רחוקות נעשה שימוש בסולמות אלו במוזיקת הג'אז.&nbsp;<br>רה דיאז מז'ור ,מי דיאז מז'ור. סול דיאז מז'ור, לה דיאז מז'ור,סי דיאז מז'ור,&nbsp;מי דיאז מינור,&nbsp;</div>
+<div style="clear: both; text-align: justify;">סי דיאז מינור, פה במול מז'ור,דו במול מינור,רה במול מינור,פה במול מינור,סול במול מינור.&nbsp;</div>
+<div style="clear: both; text-align: justify;">&nbsp;</div>
+<div style="clear: both; text-align: justify;">המשך צפייה מהנה!</div>
+<div style="clear: both; text-align: justify;">&nbsp;</div>
+<div style="clear: both; text-align: justify;">&nbsp;</div>
 </div>
 </div>
 </div>
-<table dir="rtl" style="width: 594px;" border="1" width="594" cellspacing="0" cellpadding="0" align="right">
-<tbody>
-<tr>
-<td style="width: 120px; text-align: justify;">סי דיאז מז'ור</td>
-<td style="width: 180px; text-align: justify;">פה מינור- לה במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr>
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">מי דיאז מינור</td>
-<td style="width: 180px; text-align: justify;">סי במול מינור-רה במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr>
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">סי דיאז מינור</td>
-<td style="width: 180px; text-align: justify;">מי במול מינור-סול במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr>
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">פה במול מז'ור</td>
-<td style="width: 180px; text-align: justify;">לה במול מינור- דו במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-</tbody>
-</table>
-<div style="clear: both; text-align: justify;">&nbsp;</div>
-<table dir="rtl" style="width: 594px; height: 100.8px;" border="1" width="594" cellspacing="0" cellpadding="0" align="right">
-<tbody>
-<tr style="height: 16.8px;">
-<td style="width: 120px; text-align: justify;">סי דיאז מז'ור</td>
-<td style="width: 180px; text-align: justify;">פה מינור- לה במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr style="height: 16.8px;">
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">מי דיאז מינור</td>
-<td style="width: 180px; text-align: justify;">סי במול מינור-רה במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr style="height: 16.8px;">
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">סי דיאז מינור</td>
-<td style="width: 180px; text-align: justify;">מי במול מינור-סול במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr style="height: 16.8px;">
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">פה במול מז'ור</td>
-<td style="width: 180px; text-align: justify;">לה במול מינור- דו במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr style="height: 16.8px;">
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">פה במול מז'ור</td>
-<td style="width: 180px; text-align: justify;">לה במול מינור- דו במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-<tr style="height: 16.8px;">
-<td style="width: 126px; text-align: justify;">&nbsp;</td>
-<td style="width: 120px; text-align: justify;">פה במול מז'ור</td>
-<td style="width: 180px; text-align: justify;">לה במול מינור- דו במול מז'ור</td>
-<td style="width: 168px; text-align: justify;">&nbsp;</td>
-</tr>
-</tbody>
-</table>
-<div style="clear: both; text-align: justify;">&nbsp;</div>
-<div style="clear: both; text-align: justify;">&nbsp;</div>
-<div style="clear: both; text-align: justify;"><strong>המשך צפייה מהנה!</strong></div>
 </div>
